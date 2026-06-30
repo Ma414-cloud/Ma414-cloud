@@ -15,6 +15,11 @@ I'm a Software Engineer passionate about designing scalable applications, solvin
 - Spring Security
 - REST APIs
 - JWT Authentication
+ ## 📈 Problem Solving
+
+- Solved 250+ Data Structures & Algorithms problems.
+- Regularly practice coding to improve algorithmic thinking and coding skills.
+- Currently preparing for Software Development Engineer (SDE) interviews.
 
 *Database*
 - MySQL
